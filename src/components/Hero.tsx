@@ -37,7 +37,8 @@ const Hero = () => {
             <div className="font-mono text-primary text-xs md:text-sm mb-4 tracking-widest uppercase flex flex-wrap gap-x-3 gap-y-1 justify-center lg:justify-start">
               <span>|| Community Architect ||</span>
               <span>|| Blockchain Analyst ||</span>
-              <span>Trader</span>
+              <span>|| Trader ||</span>
+              <span>AI Power User</span>
             </div>
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold mb-5 leading-[0.95] tracking-tight">
               <span className="text-foreground">ONCHAIN</span>
@@ -45,9 +46,10 @@ const Hero = () => {
               <span className="text-gradient-primary">OLA</span>
             </h1>
             <p className="text-muted-foreground text-lg md:text-xl max-w-xl mb-6 leading-relaxed">
-              I build communities. I study markets. I track narratives. I analyze wallets.
-              I leverage <span className="text-foreground font-semibold">AI</span> to help projects understand
-              both <span className="text-foreground font-semibold">people</span> and <span className="text-foreground font-semibold">data</span>.
+              I help projects understand <span className="text-foreground font-semibold">people</span>.
+              I help communities stay alive. I help traders think better.
+              I study <span className="text-foreground font-semibold">attention</span>, narratives, and behavior —
+              and I document the journey publicly.
             </p>
 
             <div className="flex flex-wrap gap-3 justify-center lg:justify-start">

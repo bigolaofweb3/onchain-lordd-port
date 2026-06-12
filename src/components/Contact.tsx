@@ -1,11 +1,10 @@
 import { motion } from "framer-motion";
-import { MessageCircle, Mail, Globe, ExternalLink } from "lucide-react";
+import { MessageCircle, Mail, ExternalLink } from "lucide-react";
 
 const links = [
-  { icon: MessageCircle, label: "Telegram", href: "https://t.me/Onchain_lordPOW", color: "bg-secondary" },
-  { icon: ExternalLink, label: "X (Twitter)", href: "https://x.com/0xOlaOnchain", color: "bg-card" },
-  { icon: Globe, label: "Website", href: "https://v0-onchain-lordd.vercel.app/", color: "bg-card" },
-  { icon: Mail, label: "Email", href: "mailto:olamideolamzgold118@gmail.com", color: "bg-card" },
+  { icon: ExternalLink, label: "X (Twitter)", href: "https://x.com/0xOlaOnchain" },
+  { icon: MessageCircle, label: "Telegram POW", href: "https://t.me/Onchain_lordPOW" },
+  { icon: Mail, label: "Email", href: "mailto:olamideolamzgold118@gmail.com" },
 ];
 
 const Contact = () => {
@@ -25,7 +24,7 @@ const Contact = () => {
             Whether you're starting from zero or fixing a broken foundation, I'm here to build something that lasts.
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-md mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl mx-auto">
             {links.map((link, i) => (
               <motion.a
                 key={link.label}
