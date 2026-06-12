@@ -1,33 +1,28 @@
 import { motion } from "framer-motion";
-import { ArrowUpRight, Users, TrendingUp, Shield } from "lucide-react";
+import { ArrowUpRight, Users, Sparkles } from "lucide-react";
 
 const projects = [
   {
-    title: "Community Built From Scratch",
-    category: "Community Architecture",
-    description: "Designed and launched full community infrastructure for a Web3 startup — from zero members to a thriving, self-sustaining ecosystem with structured onboarding, engagement loops, and governance.",
-    metrics: ["0 → 5K+ members", "80% retention rate", "Self-moderating culture"],
+    title: "STARKORD",
+    role: "Community Manager",
+    icon: Sparkles,
+    description: "Built and scaled the community from scratch. Designed engagement systems, improved community culture, and created consistent discussions focused on retention over vanity metrics.",
+    metrics: ["Built from scratch", "Engagement systems designed", "Retention-first culture"],
+    lesson: "A community's strength is measured by participation, not member count.",
+  },
+  {
+    title: "DOGE-1",
+    role: "Community Manager",
     icon: Users,
-  },
-  {
-    title: "Top-Tier Project Moderation",
-    category: "Moderation & Security",
-    description: "Served as lead moderator for established Web3 projects, implementing anti-scam systems, sparking organic conversations, and maintaining community health at scale.",
-    metrics: ["99% spam eliminated", "24/7 coverage", "Zero security breaches"],
-    icon: Shield,
-  },
-  {
-    title: "Growth Strategy & Scaling",
-    category: "Strategic Growth",
-    description: "Developed and executed community growth strategies that increased visibility, awareness, and long-term engagement — without relying on fake hype or paid bots.",
-    metrics: ["3x organic growth", "Sustainable engagement", "Brand loyalty built"],
-    icon: TrendingUp,
+    description: "Built community from 0 to nearly 400 members. Structured onboarding, increased engagement, and encouraged organic participation that strengthened long-term retention.",
+    metrics: ["0 → ~400 members", "Structured onboarding", "Organic participation"],
+    lesson: "Strong onboarding compounds — every member becomes a future contributor.",
   },
 ];
 
 const Portfolio = () => {
   return (
-    <section id="portfolio" className="py-24 px-4 bg-card/50">
+    <section id="portfolio" className="py-24 px-4">
       <div className="container max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -35,49 +30,47 @@ const Portfolio = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <span className="font-mono text-primary text-sm tracking-widest uppercase">Track Record</span>
+          <span className="font-mono text-primary text-sm tracking-widest uppercase">Community Experience</span>
           <h2 className="text-3xl md:text-5xl font-bold mt-3 mb-4">
             Built. Scaled. <span className="text-gradient-primary">Delivered.</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Real results from real projects. No fluff, no vanity metrics.
+            Real projects, real systems, real retention.
           </p>
         </motion.div>
 
-        <div className="space-y-6">
-          {projects.map((project, i) => (
+        <div className="grid md:grid-cols-2 gap-6">
+          {projects.map((p, i) => (
             <motion.div
-              key={project.title}
+              key={p.title}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="group relative bg-card border border-border rounded-xl p-6 md:p-8 hover:border-primary/40 transition-all duration-300"
+              className="group bg-card border border-border rounded-xl p-6 md:p-8 hover:border-primary/40 transition-all"
             >
-              <div className="flex flex-col md:flex-row md:items-start gap-6">
-                <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
-                  <project.icon className="w-7 h-7 text-primary" />
-                </div>
-                <div className="flex-1">
-                  <div className="flex items-start justify-between mb-2">
-                    <div>
-                      <span className="font-mono text-xs text-primary tracking-wider uppercase">{project.category}</span>
-                      <h3 className="text-xl md:text-2xl font-bold text-foreground mt-1">{project.title}</h3>
-                    </div>
-                    <ArrowUpRight className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors shrink-0 mt-1" />
+              <div className="flex items-start justify-between mb-4">
+                <div className="flex items-center gap-3">
+                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
+                    <p.icon className="w-6 h-6 text-primary" />
                   </div>
-                  <p className="text-muted-foreground mb-4 leading-relaxed">{project.description}</p>
-                  <div className="flex flex-wrap gap-2">
-                    {project.metrics.map((metric) => (
-                      <span
-                        key={metric}
-                        className="font-mono text-xs bg-primary/10 text-primary px-3 py-1.5 rounded-md"
-                      >
-                        {metric}
-                      </span>
-                    ))}
+                  <div>
+                    <h3 className="text-2xl font-bold text-foreground">{p.title}</h3>
+                    <div className="font-mono text-xs text-primary tracking-wider uppercase">{p.role}</div>
                   </div>
                 </div>
+                <ArrowUpRight className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
+              </div>
+              <p className="text-muted-foreground leading-relaxed mb-4">{p.description}</p>
+              <div className="flex flex-wrap gap-2 mb-5">
+                {p.metrics.map((m) => (
+                  <span key={m} className="font-mono text-xs bg-primary/10 text-primary px-3 py-1.5 rounded-md">
+                    {m}
+                  </span>
+                ))}
+              </div>
+              <div className="border-l-2 border-primary/40 pl-4 italic text-foreground/80 text-sm">
+                "{p.lesson}"
               </div>
             </motion.div>
           ))}
