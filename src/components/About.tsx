@@ -3,9 +3,9 @@ import { Users, LineChart, Brain, TrendingUp } from "lucide-react";
 
 const pillars = [
   { icon: Users, label: "Community Architect", desc: "Building participation systems that retain." },
-  { icon: LineChart, label: "Onchain Analyst", desc: "Reading wallets, flows, and smart money." },
-  { icon: Brain, label: "AI-Powered Researcher", desc: "Using AI to compound research speed." },
-  { icon: TrendingUp, label: "Trader / Thesis Builder", desc: "Narrative-first conviction trading." },
+  { icon: LineChart, label: "Blockchain Analyst", desc: "Reading wallets, flows, and smart money." },
+  { icon: Brain, label: "AI Power User", desc: "Compounding research speed with AI workflows." },
+  { icon: TrendingUp, label: "Trader", desc: "Narrative-first conviction trading." },
 ];
 
 const About = () => {
